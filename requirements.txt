@@ -1,0 +1,12 @@
+Flask==2.3.3
+langchain==0.1.0
+langchain-groq==0.0.1
+langchain-community==0.0.10
+sentence-transformers==2.2.2
+faiss-cpu==1.7.4
+python-dotenv==1.0.0
+PyPDF2==3.0.1
+python-docx==0.8.11
+pandas==2.1.4
+Werkzeug==2.3.7
+huggingface_hub==0.16.4 

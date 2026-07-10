@@ -1,0 +1,33 @@
+# Environment variables
+.env
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Vector store files
+vector_store.index
+vector_store_metadata.json
+vector_store*.index
+vector_store*_metadata.json
+
+# Upload directory
+uploads/
+
+# OS files
+.DS_Store
+Thumbs.db
